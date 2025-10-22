@@ -28,4 +28,5 @@ Esta es una aplicación web hecha con **HTML, CSS y JavaScript**, que muestra lo
 
 1. Clona este repositorio:
    ```bash
-   git clone https://github.com/tuusuario/pokedex.git
+ git@github.com:palmalion1980/pokedex_v2.git
+
